@@ -1,0 +1,21 @@
+# Built binaries
+/winglet-terminal
+/winglet-terminal.exe
+*.exe
+
+# Runtime data file (travels with the binary, not the repo)
+winglet-terminal-data.json
+
+# Go build/test artifacts
+.gocache/
+*.test
+*.out
+
+# Node scaffolding — blessed-contrib is a visual reference only (ADR-0027),
+# never a runtime dependency; these are throwaway prototyping artifacts.
+node_modules/
+package.json
+package-lock.json
+
+# Prototyping / scratch output
+output/

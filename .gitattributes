@@ -1,0 +1,16 @@
+# Normalize line endings deterministically regardless of a contributor's
+# core.autocrlf setting. Repo blobs stay LF; Go tooling (gofmt) and CI on any
+# platform then agree. Windows working-tree checkouts may still render CRLF,
+# which is harmless — see AGENTS.md.
+* text=auto eol=lf
+
+# Go sources and the docs/config an implementer edits are always LF.
+*.go   text eol=lf
+*.md   text eol=lf
+*.json text eol=lf
+*.mod  text eol=lf
+*.sum  text eol=lf
+*.txt  text eol=lf
+
+# Prebuilt binaries and other non-text assets are never normalized.
+*.exe binary
